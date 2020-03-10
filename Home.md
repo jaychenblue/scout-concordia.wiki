@@ -5,8 +5,8 @@ Please read the appropriate sections to get familiar with the standards and conv
 ### Table of Contents
 
 * Agile workflow
-* Creating issues
 * Code conventions
+* Creating issues
 * Development guidelines
 * Finding and reporting bugs
 * Testing
