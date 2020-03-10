@@ -11,7 +11,7 @@ In general, you can safely ignore methods that match the follow criteria:
 * The method does not contain any logic
 * The method is private
 
-_Unit tests should only cover methods that are public._ Private and protected methods can be safely ignored because they are considered implementation details and should work correctly in conjunction with calls to public methods.
+_**Unit tests should only cover methods that are public.**_ Private and protected methods can be safely ignored because they are considered implementation details and should work correctly in conjunction with calls to public methods.
 
 ## System testing
 
