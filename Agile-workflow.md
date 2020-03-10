@@ -10,4 +10,4 @@ There are four sprints in total.
 
 At the end of every sprint, the app itself is presented to the product owner (PO). The PO will evaluate features delivered and user interface/experience as a client. Please note that the PO will NOT evaluate code implementation. As a result, any features that are not visible in the app cannot be approved by the PO.
 
-The professor will evaluate the code implementation, documentation and other resources.
+The professor will evaluate the code implementation, documentation and other deliverables.
