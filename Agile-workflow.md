@@ -19,3 +19,12 @@ There are four sprints in total.
 At the end of every sprint, the app itself is presented to the product owner (PO). The PO will evaluate features delivered and user interface/experience as a client. Please note that the PO will NOT evaluate code implementation. As a result, any features that are not visible in the app cannot be approved by the PO.
 
 The professor will evaluate the code implementation, documentation and other deliverables.
+
+# Agile development techniques
+Many Agile development techniques are used throughout the development of the project. The main ones are the following:
+* Agile Scrum Methodology
+* Extreme Programming (XP)
+* feature Driven Development 
+* Pair Programming 
+
+Note: As the project is progressing, we are polishing and getting better at these techniques. 
