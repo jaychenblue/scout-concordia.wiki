@@ -27,4 +27,4 @@ Many Agile development techniques are used throughout the development of the pro
 * feature Driven Development 
 * Pair Programming 
 
-Note: As the project is progressing, we are polishing and getting better at these techniques. 
+Note: As the project is progressing, we are polishing and getting more efficient at using these techniques. 
