@@ -4,7 +4,9 @@ Please read the appropriate sections to get familiar with the standards and conv
 
 ### Table of Contents
 
-1. Code conventions
-2. Development guidelines
-3. Finding and reporting bugs
-4. Testing
+* Agile
+* Code conventions
+* Development guidelines
+* Finding and reporting bugs
+* Testing
+* When is something considered DONE?
