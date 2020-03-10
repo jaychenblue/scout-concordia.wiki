@@ -6,7 +6,7 @@ The types of tests we will do are the following:
 * Code coverage
 * Acceptance testing
 
-These tests will allow us to discover bugs. Each bug will have a report. Please refer to the [Finding and reporting bugs](https://github.com/jaychenblue/scout-concordia/wiki/Finding-and-reporting-bugs) page. 
+These tests will allow us to discover bugs. Each bug will have a report. Please refer to the [finding and reporting bugs](https://github.com/jaychenblue/scout-concordia/wiki/Finding-and-reporting-bugs) page. 
 
 ## Unit testing
 
