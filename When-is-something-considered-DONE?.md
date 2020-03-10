@@ -1,4 +1,4 @@
-This project is using ZenHub to organize project pipelines and team workflow.
+This project uses ZenHub to organize project pipelines and team workflow.
 
 An issue is considered done when it satisfies the following criteria:
 
