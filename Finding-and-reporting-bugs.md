@@ -21,8 +21,7 @@ When you find a bug, please open a new GitHub issue in the following format (cop
 **Priority**:
 ```
 
-The template will look like this on zenhub:
-![Bug report template](https://imgur.com/jAxGmTi)
+
 
 # Severity Levels
 
