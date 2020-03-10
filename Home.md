@@ -4,5 +4,6 @@ Please read the appropriate sections to get familiar with the standards and conv
 
 ### Table of Contents
 
-1. Development guidelines
-2. Finding and reporting bugs
+1. Code conventions
+2. Development guidelines
+3. Finding and reporting bugs
