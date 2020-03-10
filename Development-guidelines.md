@@ -2,6 +2,11 @@
 
 Before working on a new feature or bug fix, please checkout to the master branch and create a new branch with a descriptive name.
 
+```
+git checkout master
+git branch put-name-here
+```
+
 # Commits
 
 - Make sure your commit messages are descriptive -- this means anyone reading your commit should easily understand what was done
