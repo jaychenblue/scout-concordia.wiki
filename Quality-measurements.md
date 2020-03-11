@@ -22,3 +22,14 @@ Cyclomatic complexity rankings:
 | >40 | Not at all testable <br> Very high cost and effort |
 
 Source: Software measurement 1 slides from SOEN 343 from Dr. Morales
+
+### Duplication
+Measures the number of:
+* Duplicated files
+- Number of files involved in duplication
+* Duplicated blocks
+- Number of duplicated blocks of line
+* Duplicated lines
+- Number of lines duplicated
+* Duplicated lines %
+- Formula = duplicatedLines/lines*100
