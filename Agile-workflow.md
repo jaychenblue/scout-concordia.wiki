@@ -20,11 +20,3 @@ At the end of every sprint, the app itself is presented to the product owner (PO
 
 The professor will evaluate the code implementation, documentation and other deliverables.
 
-# Agile development techniques
-Many Agile development techniques are used throughout the development of the project. The main ones are the following:
-* Agile Scrum Methodology
-* Extreme Programming (XP)
-* feature Driven Development 
-* Pair Programming 
-
-Note: As the project is progressing, we are polishing and getting more efficient at using these techniques. 
