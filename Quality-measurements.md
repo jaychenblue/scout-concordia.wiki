@@ -12,8 +12,11 @@ We will report quality metrics using SonarQube.
 
 ###Complexity
 Cyclomatic complexity is calculated based on the number of paths through the code. When the control flow of a function splits, the complexity is incremented. 
+It helps us predict testing effort, defects, maintenance costs, etc. 
 Cyclomatic complexity rankings:
-| Complexity  | Rating |
+| Complexity  | Meaning |
 | ------------- | ------------- |
-| 4 or below  | Good  |
+| 1-10 | Structured and well written
+High testability |
+
 | 5 to 7  | Medium|
