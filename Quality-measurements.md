@@ -10,7 +10,7 @@ We will report quality metrics using SonarQube.
 * Issues 
 
 
-###Complexity
+### Complexity
 Cyclomatic complexity is calculated based on the number of paths through the code. When the control flow of a function splits, the complexity is incremented. 
 It helps us predict testing effort, defects, maintenance costs, etc. 
 Cyclomatic complexity rankings:
