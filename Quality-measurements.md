@@ -25,11 +25,11 @@ Source: Software measurement 1 slides from SOEN 343 from Dr. Morales
 
 ### Duplication
 Measures the number of:
-* Duplicated files
+* Duplicated files <br>
 `Number of files involved in duplication`
-* Duplicated blocks
+* Duplicated blocks <br>
 `Number of duplicated blocks of line`
-* Duplicated lines
+* Duplicated lines <br>
 `Number of lines duplicated`
-* Duplicated lines %
+* Duplicated lines % <br>
 `Formula = duplicatedLines/lines*100`
