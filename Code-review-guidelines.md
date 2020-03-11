@@ -3,18 +3,13 @@
 ### Things we need to look for:
 * Structure and logic (static analysis)
 * Style
-* Performance
-* Test coverage
-* Design
-* Readability 
-* Functionality 
-
-### Does this code accomplish the author’s purpose?
-* Every change should have a purpose, confirm whether or not the changes actually correspond to the user’s intentions (kind of acceptance testing)
+* Design patterns
+* Readability
+* Functionality
+* Respect of code conventions
 
 ### Check legibility
-* Check if the code is easy to read or not 
-* Check for variables, do they make sense? 
-* Are there enough comments? 
-* Are the commits good? 
 
+* Check for variables, do they make sense?
+* Is the code easy to read?
+* Are the commits good?
