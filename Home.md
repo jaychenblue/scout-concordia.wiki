@@ -12,5 +12,3 @@ Please read the appropriate sections to get familiar with the standards and conv
 * Testing
 * When is something considered DONE?
 
-A printable version of the wiki can be found at the following link:
-https://docs.google.com/document/d/1u9dkmrBPVR_7nxEOuF8klJtToKhTY14qooEx0sIqe3A/edit?usp=sharing
