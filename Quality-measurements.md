@@ -1,11 +1,11 @@
 We will report quality metrics using SonarQube.
 
 ### Metrics we will measure
+* Complexity
 * Reliability
 * Maintainability
 * Duplications
 * Size
-* Complexity
 * Documentation 
 * Issues 
 
@@ -20,3 +20,5 @@ Cyclomatic complexity rankings:
 | 10-20  | Complex code <br> Medium Testability <br> Cost and effort is medium|
 | 20-40  | Very complex code <br> Low testability <br> Cost and effort are high|
 | >40 | Not at all testable <br> Very high cost and effort |
+
+Source: Software measurement 1 slides from SOEN 343 from Dr. Morales
