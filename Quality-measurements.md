@@ -17,5 +17,4 @@ Cyclomatic complexity rankings:
 | Complexity  | Meaning |
 | ------------- | ------------- |
 | 1-10 | Structured and well written <br> High testability |
-
 | 5 to 7  | Medium|
