@@ -9,6 +9,7 @@ Please read the appropriate sections to get familiar with the standards and conv
 * Creating issues
 * Development guidelines
 * Finding and reporting bugs
+* Quality measurements
 * Testing
 * When is something considered DONE?
 
