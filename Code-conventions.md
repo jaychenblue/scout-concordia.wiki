@@ -18,7 +18,7 @@ From time to time, pull the latest changes from master:
 
 * A function should not exceed the length of the computer screen (within reason)
 
-* Functions should use curly brace styling like so:
+* Functions should use curly brace styling, like so:
 
 ```sh
 function_name {
