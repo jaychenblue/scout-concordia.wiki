@@ -1,6 +1,8 @@
-SonarQube is an automatic code review tool which helps improve the quality of the code and help fix errors early in development. 
+SonarQube is an automatic static code review tool which helps improve the quality of the code and help fix errors early in development. 
 
-It can be integrated within the existing workflow in order to enable continuous code inspection across project branches and pull requests. 
+It can be integrated within the existing workflow in order to enable continuous code inspection across project branches and pull requests. It helps us:
+- insert list here
+
 
 ### Metrics SonarQube will measure
 * Complexity
