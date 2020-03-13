@@ -1,35 +1,13 @@
-We will report quality metrics using SonarQube.
+Software quality ensures that the software fulfills its purpose. It pertains to both functional and non-functional requirements. 
 
-### Metrics we will measure
-* Complexity
-* Reliability
-* Maintainability
-* Duplications
-* Size
-* Documentation 
-* Issues 
+Functional requirements determine the tasks that the software must be able to perform in order to meet the demands of the stakeholders. However, if a software if able to meet the functional requirements of stakeholders, it does not mean that the product is of good quality. 
 
-
-### Complexity
-Cyclomatic complexity is calculated based on the number of paths through the code. When the control flow of a function splits, the complexity is incremented. 
-It helps us predict testing effort, defects, maintenance costs, etc. 
-Cyclomatic complexity rankings:
-| Complexity  | Meaning |
-| ------------- | ------------- |
-| 1-10 | Structured and well written <br> High testability <br> Cost and effort is less |
-| 10-20  | Complex code <br> Medium Testability <br> Cost and effort is medium|
-| 20-40  | Very complex code <br> Low testability <br> Cost and effort are high|
-| >40 | Not at all testable <br> Very high cost and effort |
-
-Source: Software measurement 1 slides from SOEN 343 from Dr. Morales
-
-### Duplication
-Measures the number of:
-* Duplicated files <br>
-`Number of files involved in duplication`
-* Duplicated blocks <br>
-`Number of duplicated blocks of line`
-* Duplicated lines <br>
-`Number of lines duplicated`
-* Duplicated lines % <br>
-`Formula = duplicatedLines/lines*100`
+According to the *International Organization for Standardization ISO 25010* software product quality, the following eight characteristics determine the non-functional quality of a software:
+- Functional sustainability
+- Reliability
+- Performance efficiency
+- Operability
+- Security
+- Compatibility
+- Maintainability
+- Transferability  
