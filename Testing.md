@@ -1,3 +1,19 @@
+Software testing is a part of the software development lifecycle. The goal of testing is to ensure that the code to be deployed is of high quality and that it contains no bugs and logical errors. 
+
+Testing types:
+- Manual 
+- Automatic 
+
+Testing methods:
+- Static
+- Dynamic
+
+Testing approaches:
+- Black box
+- White box
+- Gray box 
+
+
 For this project, several levels of testing will be done.
 The types of tests we will do are the following:
 * Unit testing
