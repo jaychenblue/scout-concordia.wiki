@@ -17,5 +17,7 @@ Originally it was thought that possibly with a list of points we may be able to 
 **Accomplishments**: (What does this issue bring to the table / allow us to move forward?) - use points
 * Creates a data structure that can be used within the project for outdoor directions
 
-*** Lastly don't forget to tag your issues with labels, estimates, assignees, epics, milestones and moving the issue to the corresponding pipelines and linking them to the appropriate pull requests when created. An example can be found here:
+*** Lastly don't forget to tag your issues with labels, estimates, assignees, epics, milestones and moving the issue to the corresponding pipelines and linking them to the appropriate pull requests when created.
+Actual working Examples:
 https://github.com/jaychenblue/scout-concordia/issues/138
+https://github.com/jaychenblue/scout-concordia/issues/140
