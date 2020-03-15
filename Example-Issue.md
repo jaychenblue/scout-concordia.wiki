@@ -19,5 +19,5 @@ Originally it was thought that possibly with a list of points we may be able to 
 
 *** Lastly don't forget to tag your issues with labels, estimates, assignees, epics, milestones and moving the issue to the corresponding pipelines and linking them to the appropriate pull requests when created.
 Actual working Examples:
-https://github.com/jaychenblue/scout-concordia/issues/138
-https://github.com/jaychenblue/scout-concordia/issues/140
+1. https://github.com/jaychenblue/scout-concordia/issues/138
+2. https://github.com/jaychenblue/scout-concordia/issues/140
