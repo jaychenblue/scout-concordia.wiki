@@ -17,10 +17,11 @@ From time to time, pull the latest changes from master:
 * Keep cohesion high. All the methods of a given class should be related and make sense together.
 
 * A function should not exceed the length of the computer screen (within reason)
-
+<!--
 * Functions should use curly brace styling, like so:
 
 ```sh
 function_name {
     // code here
 }
+-->
