@@ -16,3 +16,4 @@ To run a SonarQube analysis, you must:
 ````
 ./gradlew sonar
 ````
+- Open localhost:9000 on your browser 
