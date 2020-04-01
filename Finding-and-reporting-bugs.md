@@ -1,4 +1,4 @@
-# General
+# General bug found while running the code
 
 When you find a bug, please open a new GitHub issue in the following format (copy the snippet below and paste it in the description of the issue):
 
@@ -41,3 +41,16 @@ Low | Can be pushed to later releases
 Medium | Must be resolved before next release
 High | Defect must be resolved immediately
 
+
+# Bug detected by SonarQube 
+
+```## **Identification**
+**ID**:
+**Title**:
+**Reported by**: SonarQube / Name of person creating bug report
+**Submitted**:
+## **SonarQube report Details**
+**Summary**:
+**Non compliant example**:
+**Compliant example**:
+```
