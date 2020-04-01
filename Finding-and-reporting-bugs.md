@@ -40,3 +40,4 @@ Level | Description
 Low | Can be pushed to later releases
 Medium | Must be resolved before next release
 High | Defect must be resolved immediately
+
