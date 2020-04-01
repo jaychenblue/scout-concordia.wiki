@@ -50,6 +50,8 @@ High | Defect must be resolved immediately
 **Reported by**: SonarQube / Name of person creating bug report
 **Submitted**:
 ## **SonarQube report Details**
+**File**:
+**Lines**:
 **Summary**:
 **Non compliant example**:
 **Compliant example**:
