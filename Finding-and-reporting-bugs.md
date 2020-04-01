@@ -54,5 +54,13 @@ High | Defect must be resolved immediately
 **Lines**:
 **Summary**:
 **Non compliant example**:
+```````````````
+INSERT
+```````````````
+
 **Compliant example**:
+```````````````
+INSERT
+```````````````
+
 ```
