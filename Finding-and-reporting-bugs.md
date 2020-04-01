@@ -52,6 +52,7 @@ High | Defect must be resolved immediately
 ## **SonarQube report Details**
 **File**:
 **Lines**:
+**Defect Severity**: 
 **Summary**:
 **Non compliant example**:
 |```````````````
