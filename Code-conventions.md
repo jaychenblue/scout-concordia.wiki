@@ -39,6 +39,17 @@ Please follow the following guidelines (https://developer.atlassian.com/server/c
 - All classes must have a doc comment
 - All public constants must have a doc comment
 - All public methods must have a doc comment except:
-**  Methods that implement or override a method in an interface or superclass without adding any interesting behaviour beyond what is already documented for the overridden method
+* *  Methods that implement or override a method in an interface or superclass without adding any interesting behaviour beyond what is already documented for the overridden method
 * * Trivial getters or setters
 
+### Things you should comment
+* Block comments should use ``/** */`` instead of ``/* */``
+* Any side-effects of the method should be clear from the doc comment
+* ``@param`` tags for each parameter, even if the content is trivial
+* ``@returns`` tag for the return value, even if trivial
+* What happens if any of the arguments supplied to the method are null (saying "Should never be null" in a ``{{@param}}`` is sufficient if the behaviour is undefined, but probably bad)
+* Whether the method ever returns null, or if not, what it returns if there is no value
+* ``@throws`` tags for all declared exceptions, describing the circumstances they are thrown
+* ``@throws`` tags for any likely undeclared exceptions
+* a ``@since`` tag for any interface, or interface method
+* ``@see`` tags for other classes or methods that interact with the thing being documented in interesting ways, or for other ways to get the same information
