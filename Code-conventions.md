@@ -57,7 +57,7 @@ Please follow the following guidelines (https://developer.atlassian.com/server/c
 ### Javadoc standard comment examples
 More examples can be found here: https://jsdoc.app/
 
-** Documenting using @param tag** 
+** Documenting using @param tag ** 
 ```````
 /**
  * @param {string} somebody Somebody's name.
