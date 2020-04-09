@@ -28,3 +28,16 @@ public void exampleFunction()
     // do something
 }
 ```
+
+# Javadoc Standards
+
+We started using Javadoc standards later during Sprint 4. 
+Please follow the following guidelines (https://developer.atlassian.com/server/confluence/javadoc-standards/)
+
+### When to comment
+- All classes must have a doc comment
+- All public constants must have a doc comment
+- All public methods must have a doc comment except:
+- -Methods that implement or override a method in an interface or superclass without adding any interesting behaviour beyond what is already documented for the overridden method
+Trivial getters or setters
+
