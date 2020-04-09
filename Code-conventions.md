@@ -53,3 +53,17 @@ Please follow the following guidelines (https://developer.atlassian.com/server/c
 * ``@throws`` tags for any likely undeclared exceptions
 * a ``@since`` tag for any interface, or interface method
 * ``@see`` tags for other classes or methods that interact with the thing being documented in interesting ways, or for other ways to get the same information
+
+### Javadoc standard comment examples
+More examples can be found here: https://jsdoc.app/
+
+** Documenting using @param tag** 
+```````
+/**
+ * @param {string} somebody Somebody's name.
+ */
+function sayHello(somebody) {
+    alert('Hello ' + somebody);
+}
+```````
+
