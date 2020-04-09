@@ -62,8 +62,9 @@ More examples can be found here: https://jsdoc.app/
 /**
  * @param {string} somebody Somebody's name.
  */
-function sayHello(somebody) {
-    alert('Hello ' + somebody);
+public void sayHello(String somebody)
+{
+    System.out.println("Hello " + somebody);
 }
 ```````
 
